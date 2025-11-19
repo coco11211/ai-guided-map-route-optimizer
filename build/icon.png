@@ -1,0 +1,6 @@
+# This is a placeholder - In production, convert the SVG to PNG
+# Use a tool like ImageMagick or an online converter:
+# convert icon.svg -resize 512x512 icon.png
+# or use: https://convertio.co/svg-png/
+
+# For now, this file serves as a reminder to generate the actual PNG icon

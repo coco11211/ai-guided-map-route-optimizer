@@ -6,12 +6,18 @@ __pycache__/
 
 # Build outputs
 dist/
-build/
 release/
 *.exe
 *.dmg
 *.deb
 *.rpm
+
+# Build directory (but keep assets)
+build/*
+!build/icon.svg
+!build/icon.png
+!build/icon.ico
+!build/.gitkeep
 
 # IDE
 .vscode/

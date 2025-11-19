@@ -1,0 +1,60 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0078d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#005a9e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="routeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#50e6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="256" height="256" rx="60" fill="url(#bgGradient)"/>
+
+  <!-- Map pin markers -->
+  <g id="markers">
+    <!-- Start marker (green) -->
+    <circle cx="80" cy="100" r="12" fill="#10B981"/>
+    <circle cx="80" cy="100" r="6" fill="#ffffff"/>
+
+    <!-- Middle marker (blue) -->
+    <circle cx="140" cy="70" r="12" fill="#60A5FA"/>
+    <circle cx="140" cy="70" r="6" fill="#ffffff"/>
+
+    <!-- End marker (red) -->
+    <circle cx="180" cy="140" r="12" fill="#EF4444"/>
+    <circle cx="180" cy="140" r="6" fill="#ffffff"/>
+  </g>
+
+  <!-- Route path -->
+  <g id="route" stroke="url(#routeGradient)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 100 Q 100 80, 140 70" opacity="0.9"/>
+    <path d="M 140 70 Q 160 100, 180 140" opacity="0.9"/>
+  </g>
+
+  <!-- AI Brain icon -->
+  <g id="ai-brain" transform="translate(170, 180)">
+    <circle cx="0" cy="0" r="35" fill="#ffffff" opacity="0.95"/>
+    <!-- Neural network nodes -->
+    <circle cx="-12" cy="-8" r="4" fill="#0078d4"/>
+    <circle cx="0" cy="-10" r="4" fill="#0078d4"/>
+    <circle cx="12" cy="-8" r="4" fill="#0078d4"/>
+    <circle cx="-8" cy="5" r="4" fill="#0078d4"/>
+    <circle cx="8" cy="5" r="4" fill="#0078d4"/>
+    <!-- Neural network connections -->
+    <line x1="-12" y1="-8" x2="-8" y2="5" stroke="#0078d4" stroke-width="1.5" opacity="0.6"/>
+    <line x1="0" y1="-10" x2="-8" y2="5" stroke="#0078d4" stroke-width="1.5" opacity="0.6"/>
+    <line x1="0" y1="-10" x2="8" y2="5" stroke="#0078d4" stroke-width="1.5" opacity="0.6"/>
+    <line x1="12" y1="-8" x2="8" y2="5" stroke="#0078d4" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-12" y1="-8" x2="0" y2="-10" stroke="#0078d4" stroke-width="1.5" opacity="0.6"/>
+    <line x1="0" y1="-10" x2="12" y2="-8" stroke="#0078d4" stroke-width="1.5" opacity="0.6"/>
+  </g>
+
+  <!-- Decorative elements -->
+  <circle cx="50" cy="180" r="3" fill="#ffffff" opacity="0.4"/>
+  <circle cx="120" cy="200" r="3" fill="#ffffff" opacity="0.4"/>
+  <circle cx="200" cy="60" r="3" fill="#ffffff" opacity="0.4"/>
+</svg>
